@@ -16,7 +16,9 @@ _World of Earth Science_
 _World of Chemistry_  
 _How Products are Made_  
 
-
 ###Contributing Writer
 _Grzimek's Animal Life Encyclopedia_  
-"Speedometer" in _How Products are Made_  
+"Speedometer" in _How Products are Made_   
+
+###Blog Posts
+[Arizona Technology Council](http://blog.aztechcouncil.org/blog/2013/05/21/a-quick-primer-on-the-high-technology-business-investment-fund/)
