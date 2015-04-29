@@ -1,7 +1,7 @@
 ##Contributing Editor
-_Infectious Diseases: In Context_
-_Climate Change: In Context_
-_Global Issues: In Context_
+_Infectious Diseases: In Context_  
+_Climate Change: In Context_  
+_Global Issues: In Context_  
 _Crime and Punishment: Essential Primary Sources_
 _Immigration and Multiculturalism: Essential Primary Sources_
 _Government, Politics and Protest: Essential Primary Sources_
