@@ -1,4 +1,4 @@
-###Web Content  
+###Website Content  
 [EarthCube.org](www.earthcube.org)
 
 ###Contributing Editor
