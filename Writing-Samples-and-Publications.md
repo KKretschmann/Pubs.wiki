@@ -1,4 +1,7 @@
-##Contributing Editor
+###Web Content  
+[EarthCube.org](www.earthcube.org)
+
+###Contributing Editor
 _Infectious Diseases: In Context_  
 _Climate Change: In Context_  
 _Global Issues: In Context_  
@@ -14,6 +17,6 @@ _World of Chemistry_
 _How Products are Made_  
 
 
-##Contributing Writer
+###Contributing Writer
 _Grzimek's Animal Life Encyclopedia_  
 "Speedometer" in _How Products are Made_  
