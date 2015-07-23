@@ -1,6 +1,4 @@
-<p align="right">**Kate Kretschmann**
-Salary History and Requirements 
-July 22, 2015</>
+## Kate Kretschmann, July 2015
 
 **Project Coordinator (2015)**
 Arizona Geological Survey, Tucson, AZ
