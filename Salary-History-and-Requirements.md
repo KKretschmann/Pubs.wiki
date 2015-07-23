@@ -1,10 +1,10 @@
-## Kate Kretschmann, July 2015
+### ## Kate Kretschmann, July 2015
 
 **Project Coordinator (2015)**
 Arizona Geological Survey, Tucson, AZ
 Salary: $47,000, with benefits package
 
-**Content Developer/Project Coordinator (2013) **
+**Content Developer/Project Coordinator (2013)**
 Injected Media, Tucson, AZ
 Salary: $33,000
 
@@ -21,6 +21,5 @@ Average hourly wage: $25-$40
 Cengage Learning, Farmington Hills, MI
 Ending Salary: $35,000, with benefits package
 Beginning Salary: $29,000, with benefits package
-
 
 **Salary Requirements:** $40,000 - $50,000
